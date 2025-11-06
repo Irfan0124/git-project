@@ -6,3 +6,4 @@ farhenheit = (cel * 9/5) + 32
 
 print(f"celcius:{cel}")
 print(f"setelah diubah ke farhenheit: {farhenheit}")
+#tambahan
