@@ -1,9 +1,16 @@
 import numpy as np
 
-cel = np.array([22,21,20,29,32,19,15,12,19,20])
+keuntungan = np.array([250, 300, 280, 310, 260, 400, 350, 330, 370, 290, 310, 420, 390, 280])
 
-farhenheit = (cel * 9/5) + 32
+rata_rata = np.mean(keuntungan)
 
-print(f"celcius:{cel}")
-print(f"setelah diubah ke farhenheit: {farhenheit}")
-#tambahan
+tertinggi = np.max(keuntungan)
+terendah = np.min(keuntungan)
+
+hari_tertinggi = np.argmax(keuntungan) + 1  
+hari_terendah = np.argmin(keuntungan) + 1
+
+print("Data Keuntungan Harian (14 hari):", keuntungan)
+print(f"Rata-rata Keuntungan: {rata_rata:.2f}")
+print(f"Keuntungan Tertinggi: {tertinggi} (pada hari ke-{hari_tertinggi})")
+print(f"Keuntungan Terendah: {terendah} (pada hari ke-{hari_terendah})")
