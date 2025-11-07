@@ -14,3 +14,4 @@ print("Data Keuntungan Harian (14 hari):", keuntungan)
 print(f"Rata-rata Keuntungan: {rata_rata:.2f}")
 print(f"Keuntungan Tertinggi: {tertinggi} (pada hari ke-{hari_tertinggi})")
 print(f"Keuntungan Terendah: {terendah} (pada hari ke-{hari_terendah})")
+#perubahan
